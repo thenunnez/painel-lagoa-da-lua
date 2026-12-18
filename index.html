@@ -78,6 +78,16 @@
   .fact .big{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.9rem;color:var(--teal-deep);line-height:1.1;white-space:nowrap;flex:none}
   .fact .label{color:var(--muted);font-size:.93rem;margin-top:4px}
 
+  /* Timeline */
+  .timeline{list-style:none;margin:0;padding:6px 0 0;display:grid}
+  .timeline li{display:grid;grid-template-columns:64px 18px 1fr;gap:0 12px;position:relative;padding-bottom:20px}
+  .timeline li:last-child{padding-bottom:2px}
+  .timeline .time{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.08rem;color:var(--teal-deep);text-align:right;line-height:1.35;white-space:nowrap}
+  .timeline .dot{width:13px;height:13px;border-radius:50%;background:var(--aqua);border:3px solid var(--surface);box-shadow:0 0 0 2px var(--aqua);margin-top:5px;justify-self:center;position:relative;z-index:1}
+  .timeline li:not(:last-child)::before{content:"";position:absolute;left:calc(64px + 12px + 8px);top:22px;bottom:-2px;width:2px;background:var(--line)}
+  .timeline b{display:block;line-height:1.35}
+  .timeline span{color:var(--muted);font-size:.93rem}
+
   .copy-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:22px}
   .btn{appearance:none;border:0;cursor:pointer;background:var(--teal);color:#fff;font:inherit;font-weight:700;padding:13px 22px;border-radius:999px;display:inline-flex;align-items:center;gap:9px}
   @media (prefers-color-scheme: dark){ .btn{color:#052e2b} }
@@ -149,6 +159,30 @@
     </div>
   </div>
 
+  <section aria-labelledby="roteiro">
+    <div class="sec-head"><h2 id="roteiro">Roteiro · 24/12</h2><span class="rule"></span></div>
+    <article class="card">
+      <ol class="timeline">
+        <li>
+          <span class="time">02:30</span><span class="dot" aria-hidden="true"></span>
+          <div><b>Saída de Rondonópolis</b><span>Rumo a Poxoréu – MT</span></div>
+        </li>
+        <li>
+          <span class="time">03:30</span><span class="dot" aria-hidden="true"></span>
+          <div><b>Trilha no Morro da Mesa</b><span>Início da subida, em Poxoréu – MT</span></div>
+        </li>
+        <li>
+          <span class="time">05:00</span><span class="dot" aria-hidden="true"></span>
+          <div><b>Nascer do sol no topo</b></div>
+        </li>
+        <li>
+          <span class="time">08:00</span><span class="dot" aria-hidden="true"></span>
+          <div><b>Lagoa da Lua</b><span>Assim que descer, seguir pra lagoa — roteiro a partir das 8h</span></div>
+        </li>
+      </ol>
+    </article>
+  </section>
+
   <section aria-labelledby="encontro">
     <div class="sec-head"><h2 id="encontro">Encontro e o local</h2><span class="rule"></span></div>
     <div class="grid">
@@ -160,8 +194,8 @@
           </span>
           Ponto de encontro e horário
         </h3>
-        <p class="meet-big">A definir</p>
-        <p class="meet-note">Será definido e informado em breve.</p>
+        <p class="meet-big">02:30 · Rondonópolis</p>
+        <p class="meet-note">Saída pra trilha do Morro da Mesa (Poxoréu). Depois da descida, Lagoa da Lua a partir das 8h.</p>
       </article>
 
       <article class="card">
@@ -258,7 +292,7 @@
     <div class="facts">
       <div class="fact">
         <div class="big">24/12</div>
-        <div class="label">Quinta-feira, 24 de dezembro de 2026</div>
+        <div class="label">Morro da Mesa de madrugada, Lagoa da Lua a partir das 8h</div>
       </div>
       <div class="fact">
         <div class="big">15 m</div>
@@ -280,9 +314,11 @@
 
 <script>
   var lista = [
-    "Lagoa da Lua — Primavera do Leste/MT",
-    "Dia 24/12/2026 (quinta-feira)",
-    "Ponto de encontro e horário: a definir, será informado em breve.",
+    "Roteiro 24/12/2026 (quinta-feira)",
+    "02:30 — Saída de Rondonópolis",
+    "03:30 — Trilha no Morro da Mesa, Poxoréu/MT (início da subida)",
+    "05:00 — Nascer do sol no topo",
+    "A partir das 8h — Lagoa da Lua, Primavera do Leste/MT (logo após a descida)",
     "",
     "O que levar:",
     "- Colete salva-vidas (pra quem não sabe nadar)",
